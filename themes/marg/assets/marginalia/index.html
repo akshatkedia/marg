@@ -13,9 +13,27 @@
     // Optional keys (defaults in brackets): autoDraw [true], transform [true],
     // ink ['#da100d'], elements [{}]: how often each element appears, 1 = normal, 0 = never.
     window.MARGINALIA_CONFIG = {
-      pace: 2.0,
-      fullness: 1.0,
-      markSize: 4.5,
+      pace: 1.3,
+      fullness: 0.7,
+      markSize: 10.0,
+      elements: {
+        drip: 0, // ink line
+        dots: 1.75,
+        stitch: 1.75, // running stitch
+        cross: 0.5, // cross stitch
+        colour: 0, // colouring
+        loops: 0,
+        tangle: 1.75,
+        star: 0,
+        sun: 0,
+        tree: 0,
+        flower: 0,
+        birds: 0,
+        rule: 3, // straight stroke
+        corners: 3.25, // right-angle corners
+        coil: 3, // balanced spiral
+        squaretrail: 3, // stepped square trail
+      },
     };
   </script>
   <style>
